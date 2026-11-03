@@ -3,4 +3,6 @@
 ___
 > he him call me mr or val or billy or whoever im cosplaying
 
+> im a minor. basic dni. bbs dni
+
 > ask for more info if u befriend me
