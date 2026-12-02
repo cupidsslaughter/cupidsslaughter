@@ -6,3 +6,5 @@ ___
 > im a minor. basic dni. bbs dni
 
 > ask for more info if u befriend me
+
+> deco my tree if you think im cool
