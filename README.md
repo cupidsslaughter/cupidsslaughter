@@ -7,4 +7,4 @@ ___
 
 > ask for more info if u befriend me
 
-> deco my tree if you think im cool
+> deco my [tree](https://decomytree.net/t/qkvkbjtk) if you think im cool
